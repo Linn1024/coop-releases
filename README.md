@@ -27,7 +27,8 @@ copied. Settings and standalone saves live in `%LOCALAPPDATA%\Linn1024Coop`;
 
 See [portable build and verification details](PORTABLE.md). The [Windows release](https://github.com/Linn1024/coop-releases/releases/tag/windows-2026-10-27)
 also retains all previous installers and the complete eight-DLL emulator bundle.
-Batman?s earlier enemy-grab fix is included; see [its verification](BATMAN-UPDATE.md).
+All three Batman Returns downloads include the November 29 co-op grab and
+dynamite fixes. [Batman Returns update and verification](BATMAN-UPDATE.md)
 
 # Using the co-op cores in an emulator
 

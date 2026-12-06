@@ -1,3 +1,17 @@
+# Batman Returns co-op update on 6 December 2026
+
+The portable Windows ZIP, Windows installer, and emulator core bundle include
+the November 29 fixes for co-op grab ownership and dynamite pickup and throwing.
+[Gameplay source](https://github.com/Linn1024/batmanReturnsCoop/commit/cee794b16e26d0c1545cae0711169de5661e29bd)
+
+Both packaged cores passed boss and regular enemy grab tests, dynamite tests
+for both players, and save-state, video, and audio replay checks. Both loaded
+a save made with the October release and resumed co-op. The portable app passed
+ROM picker, controls, and ten-slot save checks. The installer passed ROM
+validation, launcher startup, and reinstall checks for existing saves and
+controls. The emulator bundle passed Libretro API checks for all eight DLLs.
+[Downloads and verification files](https://github.com/Linn1024/coop-releases/releases/tag/windows-2026-10-27)
+
 # Batman Returns core update ? 27 October 2026
 
 Batman Returns co-op update: 2026-10-27
